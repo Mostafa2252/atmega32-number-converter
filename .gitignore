@@ -1,0 +1,20 @@
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.lss
+*.map
+*.eep
+*.srec
+*.a
+.vs/
+*.suo
+*.user
+*.componentinfo.xml
+Backup of *
+*.pdsclr
+*.workspace
+Last Loaded*
+Thumbs.db
+Project Backups/
